@@ -1,9 +1,4 @@
-"""
-frontend.py - how the app looks: the theme (background image + CSS) and the reusable
-interface pieces (hero banner, cards, tables, badges, pagination controls, medical-history form).
 
-Only the LOOK lives here. All database logic stays in database.py / app.py.
-"""
 import base64
 import html
 import math
