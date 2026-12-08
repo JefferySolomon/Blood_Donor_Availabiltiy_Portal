@@ -1,9 +1,4 @@
-"""
-database.py - everything that touches the SQLite database, plus the rules built on top of it
-(password hashing, login lock, donor eligibility, blood-group compatibility).
 
-This file does not import Streamlit, so it can be tested on its own.
-"""
 import hashlib
 import hmac
 import math
